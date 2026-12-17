@@ -1,0 +1,21 @@
+Owner: CN=Samasya Desk, OU=Samasya, O=Samasya, L=Hyderabad, ST=Telangana, C=IN
+Issuer: CN=Samasya Desk, OU=Samasya, O=Samasya, L=Hyderabad, ST=Telangana, C=IN
+Serial number: dbbebcf6da228f1b
+Valid from: Thu Dec 17 19:27:15 IST 2026 until: Mon May 04 19:27:15 IST 2054
+Certificate fingerprints:
+	 SHA1: 53:B2:97:E5:50:09:47:2F:D3:F8:2D:6B:8D:7A:19:68:07:ED:F8:E6
+	 SHA256: DE:15:6B:C9:AF:0D:84:EF:BD:A2:34:2F:49:38:2B:C7:EF:D3:9D:CB:C9:5C:AD:00:F6:43:91:AF:8D:7B:65:B8
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 2048-bit RSA key
+Version: 3
+
+Extensions: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: 9C B9 A6 50 56 9E 15 7C   EE 1E 0F 63 20 C9 47 4C  ...PV......c .GL
+0010: 4F 9A C2 5A                                        O..Z
+]
+]
+
