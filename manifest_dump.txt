@@ -1,0 +1,28 @@
+<!-- xmlns:android = http://schemas.android.com/apk/res/android -->
+<manifest versionCode=0x00000002 versionName=1.1 package=com.samasya.desk>
+ <uses-sdk minSdkVersion=0x0000001A targetSdkVersion=0x00000025>
+ <uses-permission name=android.permission.INTERNET>
+ <permission name=com.samasya.desk.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x00000002>
+ <uses-permission name=com.samasya.desk.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION>
+ <application allowBackup=0xFFFFFFFF>
+  <activity name=com.samasya.desk.MainActivity exported=0xFFFFFFFF launchMode=0x00000002 configChanges=0x00001FF4>
+   <intent-filter >
+    <action name=android.intent.action.MAIN>
+    <category name=android.intent.category.LAUNCHER>
+  <provider name=androidx.core.content.FileProvider exported=false authorities=com.samasya.desk.fileprovider>
+   <meta-data name=android.support.FILE_PROVIDER_PATHS resource=0x7F100001>
+  <provider name=androidx.startup.InitializationProvider exported=false authorities=com.samasya.desk.androidx-startup>
+   <meta-data name=androidx.emoji2.text.EmojiCompatInitializer value=androidx.startup>
+   <meta-data name=androidx.lifecycle.ProcessLifecycleInitializer value=androidx.startup>
+   <meta-data name=androidx.profileinstaller.ProfileInstallerInitializer value=androidx.startup>
+  <uses-library name=androidx.window.extensions>
+  <uses-library name=androidx.window.sidecar>
+  <receiver name=androidx.profileinstaller.ProfileInstallReceiver permission=android.permission.DUMP exported=0xFFFFFFFF>
+   <intent-filter >
+    <action name=androidx.profileinstaller.action.INSTALL_PROFILE>
+   <intent-filter >
+    <action name=androidx.profileinstaller.action.SKIP_FILE>
+   <intent-filter >
+    <action name=androidx.profileinstaller.action.SAVE_PROFILE>
+   <intent-filter >
+    <action name=androidx.profileinstaller.action.BENCHMARK_OPERATION>
