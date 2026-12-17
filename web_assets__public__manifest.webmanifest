@@ -1,0 +1,17 @@
+﻿{
+  "name": "Samasya Desk",
+  "short_name": "SamasyaDesk",
+  "description": "AI-powered multi-agent problem-solving and coordination platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4fbfa",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/app-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
