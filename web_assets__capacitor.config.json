@@ -1,0 +1,7 @@
+{
+	"appId": "com.samasya.desk",
+	"appName": "Samasya Desk",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"loggingBehavior": "debug"
+}
